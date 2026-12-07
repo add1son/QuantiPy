@@ -20,8 +20,9 @@ https://add1son.com/blog/quantipy/
   - [Data Sources](#datasources)
   - [Data Display](#datadisplay)
 -----------------------------------------------------------------------------
-
-## Data Sources
+## Project Contents
+ * [computer_scripts](./computer_scripts/)
+## Data Sources 
  * [OpenStreetMap](https://www.openstreetmap.org) - Google Maps Replacement with API access
  * [GPSLogger by Basic Air Data](https://github.com/BasicAirData/GPSLogger) - GPS Logger for Android (Replacement for Google Location History)
  * [GPSLogger by mendhak @ gpslogger.app](https://github.com/mendhak/gpslogger) - GPS Logger For Android (Battery efficient Google Location History Replacement)
@@ -35,6 +36,7 @@ https://add1son.com/blog/quantipy/
  * [Kimai](https://github.com/kevinpapst/kimai2) - Web-based and open source time-tracking application 
  * [Activity Watch](https://github.com/ActivityWatch/activitywatch) - Log what you do on your computer. Simple (yet powerful), extensible, no third parties.
 ## Data Display
+ * [obsidian](https://obsidian.md/) - Great destination for plain markdown files with as much additional plugin support as you could ask for
  * [umap](https://umap.openstreetmap.fr/en/) - Create layers on OpenStreetMap and Embed and share your map ([Source Code](https://github.com/umap-project/umap))
  * [RedNotebook](https://rednotebook.sourceforge.io/) - GPL licensed Journal that allows for a lot of really useful features. 
 ## Resources & Comparisons 
