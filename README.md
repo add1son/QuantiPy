@@ -8,7 +8,7 @@ The goal of this project is to be FOSS with integration with tools that are avai
 
 This project may function as a bit of a "choose your own adventure game" in that it will offer a starting ground of a dashboard. As a user of the tools listed below the output can be customized on an opt-in basis.
 
-https://add1son.com/blog/quantipy/
+https://add1son.com/blog/quantipy.html
 
 ## What do we want to collect for self analysis?
 * Heath Data - Heart Rate, Steps, Sleep, Meditation, Weight
